@@ -1,0 +1,21 @@
+img {
+    height: 1280px;
+  object-fit: contain;
+}
+
+body {
+    background-color: rgb(71, 71, 71);
+}
+
+#Aboutsec {
+    color: white;
+    font-size: 30px;
+}
+
+
+.midsection {
+    width: 1360px;
+    height: 760px;
+    background-color: gray;
+    border: 10px solid rgb(128, 134, 109);
+}
